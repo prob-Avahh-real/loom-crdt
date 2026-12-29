@@ -1,0 +1,35 @@
+/* tslint:disable */
+/* eslint-disable */
+export const memory: WebAssembly.Memory;
+export const __wbg_loomdoc_free: (a: number, b: number) => void;
+export const loomdoc_computeDelta: (a: number, b: number, c: number) => [number, number, number, number];
+export const loomdoc_deleteMeta: (a: number, b: number, c: number) => [number, number, number, number];
+export const loomdoc_deleteText: (a: number, b: number, c: number) => [number, number, number, number];
+export const loomdoc_documentHash: (a: number) => [number, number];
+export const loomdoc_exportLocalSnapshot: (a: number) => [number, number, number, number];
+export const loomdoc_exportSnapshot: (a: number) => [number, number, number, number];
+export const loomdoc_importSnapshot: (a: number, b: number, c: number) => [number, number, number, number];
+export const loomdoc_insertText: (a: number, b: number, c: number, d: number) => [number, number, number, number];
+export const loomdoc_inspect: (a: number) => [number, number, number, number];
+export const loomdoc_mergeDelta: (a: number, b: number, c: number) => [number, number, number, number];
+export const loomdoc_metadata: (a: number) => [number, number, number, number];
+export const loomdoc_new: () => number;
+export const loomdoc_opCount: (a: number) => number;
+export const loomdoc_opLog: (a: number) => [number, number, number, number];
+export const loomdoc_peerId: (a: number) => [number, number];
+export const loomdoc_peerShort: (a: number) => [number, number];
+export const loomdoc_pendingCount: (a: number) => number;
+export const loomdoc_restoreLocal: (a: number, b: number) => [number, number, number];
+export const loomdoc_setMeta: (a: number, b: number, c: number, d: number, e: number) => [number, number, number, number];
+export const loomdoc_signaturesValid: (a: number) => number;
+export const loomdoc_stateVector: (a: number) => [number, number, number, number];
+export const loomdoc_text: (a: number) => [number, number];
+export const start: () => void;
+export const __wbindgen_exn_store: (a: number) => void;
+export const __externref_table_alloc: () => number;
+export const __wbindgen_externrefs: WebAssembly.Table;
+export const __wbindgen_free: (a: number, b: number, c: number) => void;
+export const __wbindgen_malloc: (a: number, b: number) => number;
+export const __wbindgen_realloc: (a: number, b: number, c: number, d: number) => number;
+export const __externref_table_dealloc: (a: number) => void;
+export const __wbindgen_start: () => void;
