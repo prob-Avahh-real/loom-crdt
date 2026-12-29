@@ -1,0 +1,19 @@
+[package]
+name = "crdt-wasm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "WebAssembly bridge exposing the Loom CRDT document engine to JavaScript."
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+crdt-core.workspace = true
+wasm-bindgen.workspace = true
+js-sys.workspace = true
+console_error_panic_hook.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+getrandom.workspace = true

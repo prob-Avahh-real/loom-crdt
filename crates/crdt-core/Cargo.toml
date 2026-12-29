@@ -1,0 +1,22 @@
+[package]
+name = "crdt-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Local-first sequence and map CRDTs with HLC ordering, delta sync, and Ed25519 authorship."
+
+[dependencies]
+ed25519-dalek.workspace = true
+hex.workspace = true
+rand.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+getrandom.workspace = true
+
+[dev-dependencies]
+rand.workspace = true

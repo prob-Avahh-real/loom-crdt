@@ -1,0 +1,21 @@
+{
+  "name": "crdt-wasm",
+  "type": "module",
+  "description": "WebAssembly bridge exposing the Loom CRDT document engine to JavaScript.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/loom-crdt/loom-crdt"
+  },
+  "files": [
+    "crdt_wasm_bg.wasm",
+    "crdt_wasm.js",
+    "crdt_wasm.d.ts"
+  ],
+  "main": "crdt_wasm.js",
+  "types": "crdt_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}

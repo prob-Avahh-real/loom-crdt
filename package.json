@@ -1,0 +1,16 @@
+{
+  "name": "loom-crdt",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local-first collaborative document engine with a Rust/WASM CRDT core.",
+  "license": "MIT",
+  "scripts": {
+    "build:wasm": "wasm-pack build crates/crdt-wasm --target web --out-dir ../../apps/web/src/wasm --release && rm -f apps/web/src/wasm/.gitignore",
+    "build:wasm-node": "wasm-pack build crates/crdt-wasm --target nodejs --out-dir pkg-node --release",
+    "verify:wasm": "npm run build:wasm-node && node apps/web/scripts/verify-wasm.mjs",
+    "dev": "npm run build:wasm && npm --prefix apps/web run dev",
+    "build": "npm run build:wasm && npm --prefix apps/web run build",
+    "typecheck": "npm --prefix apps/web run typecheck",
+    "test": "cargo test --workspace"
+  }
+}
